@@ -1,0 +1,7 @@
+bash lahn/install.sh --project /content/debug/v0130/dsl_01
+bash lahn/install.sh --project /content/debug/v0130/dsl_02
+cp kurd_982e3dca.txt /content/debug/v0130/dsl_01/
+cp kurd_982e3dca.txt /content/debug/v0130/dsl_02/
+opencode pair && opencode service get password
+git clone https://github.com/akbargherbal/arabmaqamrock.git
+git clone https://github.com/akbargherbal/lahn.git

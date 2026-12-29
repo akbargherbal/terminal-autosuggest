@@ -1,0 +1,50 @@
+[
+  {
+    "key": "ctrl+alt+l",
+    "command": "workbench.action.terminal.sendSequence",
+    "when": "terminalFocus",
+    "args": {
+      "text": "for d in /content/debug/v0130/dsl_0{1,2}; do bash lahn/install.sh --project $d && cp kurd_982e3dca.txt $d/; done && opencode pair && opencode service get password"
+    }
+  },
+  {
+    "key": "ctrl+alt+1",
+    "command": "workbench.action.terminal.sendSequence",
+    "when": "terminalFocus",
+    "args": {
+      "text": "bash lahn/install.sh --project /content/debug/v0130/dsl_01"
+    }
+  },
+  {
+    "key": "ctrl+alt+2",
+    "command": "workbench.action.terminal.sendSequence",
+    "when": "terminalFocus",
+    "args": {
+      "text": "bash lahn/install.sh --project /content/debug/v0130/dsl_02"
+    }
+  },
+  {
+    "key": "ctrl+alt+c",
+    "command": "workbench.action.terminal.sendSequence",
+    "when": "terminalFocus",
+    "args": {
+      "text": "cp kurd_982e3dca.txt /content/debug/v0130/dsl_01/"
+    }
+  },
+  {
+    "key": "ctrl+alt+v",
+    "command": "workbench.action.terminal.sendSequence",
+    "when": "terminalFocus",
+    "args": {
+      "text": "cp kurd_982e3dca.txt /content/debug/v0130/dsl_02/"
+    }
+  },
+  {
+    "key": "ctrl+alt+p",
+    "command": "workbench.action.terminal.sendSequence",
+    "when": "terminalFocus",
+    "args": {
+      "text": "opencode pair && opencode service get password"
+    }
+  }
+]
